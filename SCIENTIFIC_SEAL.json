@@ -1,0 +1,20 @@
+{
+  "FINDINGS.md": "5a90254eb6e62ad2fa569dbfea7287ed6c6c203ee923bb07611ed346569a3e27",
+  "FRESH_REPRODUCTION.json": "b42d418a656a88d3aa3237c16337ffe6a063b439fcba2070da7cc582059cac0d",
+  "PROTOCOL.md": "3692f10d4a211cae7b30873bf42223eb5d2b6946cf410df70d1e198c7c11e9da",
+  "READING.md": "98ba1f7c4c648158011174d753122f171b7e84e44085348675bb4fdfd8a4723c",
+  "SOURCE_EXECUTION.json": "eb5999d05b64685db5c771c1f266ac9389b4e6212cfde3513a9c432efa8ee308",
+  "check_results.py": "45c28858403503f308c5b8c215fcb7cb8f22294ad54f2fa6c3a560dc2ef2ffa9",
+  "check_trace_snapshot.py": "2d6907af0996527c8b744436157d6c089c4991839fa2970248a11f776016d363",
+  "energy.py": "4c52af56e89100919247a15bb15cbe7932f2e7c73427afabc029a6df8cd385fb",
+  "execution-source/energy.py": "0ed0eef89fb92e356727702e1105413261b91f1e3c9745cc67ea5db829c14d48",
+  "execution-source/study.py": "8e0e562f903e1e06974aa6f8014a51c274c97dbbdc63e26eb06c18f8d8f63f4e",
+  "independent-check.json": "bbca51432a7014494e6a042e898ab4af8cea6b66072355a7ac05e1c479c33c88",
+  "results/factors.json.gz": "f6ccc4b1aa60703dfd6e431bcbc51b12185f114df3e2b3a21b872a8e0b6ed98e",
+  "results/manifest.json": "71f96e4db9ba1f768cd3b0a43132fd6e5f682af79c613471881d732e6a874ddf",
+  "results/summary.json": "6a0720e0f59126686b9a459fa8368674ec1e2587fbce30521585dcc874aa8bd6",
+  "results/tables.json.gz": "542412da48ed8238e884330865fc2f321299adc6daa2ad94c574b3ad54c4f74b",
+  "results/terminal.json": "d5b8b5a7b956b636e3b7cf9384365926dfb2e48d7c579139adee39028d1c00eb",
+  "sources/ACQUISITION.json": "b30c32a40ac50b5dfa97f2f4a1b677b32db2e21ec676407a257c9ceb38af982e",
+  "study.py": "8e0e562f903e1e06974aa6f8014a51c274c97dbbdc63e26eb06c18f8d8f63f4e"
+}

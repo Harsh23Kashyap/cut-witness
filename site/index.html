@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Cut Witness · An energy certificate desk</title
+  ><link rel="stylesheet" href="style.css" /><a class="skip" href="#desk"
+    >Skip to certificate desk</a
+  >
+  <header>
+    <a href="#">CUT / WITNESS</a><span>A study by Harsh Kashyap</span
+    ><button id="theme">Dark theme</button>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">ENERGY MINIMIZATION / INSPECT THE CONSTRUCTION</p>
+      <h1>A minimum is useful.<br />A witness tells you why.</h1>
+      <p>
+        Follow a small energy function into a graph cut. Inspect the offset,
+        changed variables and exact assignments—or see why this construction
+        refuses it.
+      </p>
+      <a class="action" href="#desk">Open the certificate desk ↓</a>
+    </section>
+    <section class="findings" aria-label="Study findings">
+      <div><strong>2,301</strong><span>tables accepted out of 6,667</span></div>
+      <div><strong>0</strong><span>accepted energy mismatches</span></div>
+      <div>
+        <strong>576 / 576</strong
+        ><span>authored regrouping cases certified</span>
+      </div>
+    </section>
+    <section id="desk" tabindex="-1">
+      <div class="sectionhead">
+        <div>
+          <p class="eyebrow">01 / THE CERTIFICATE DESK</p>
+          <h2>See every assignment.</h2>
+        </div>
+        <button id="export" disabled>Export certificate ↓</button>
+      </div>
+      <p>
+        These are saved, exhaustively checked integer cases. This desk replays
+        the study; it does not run an image segmentation model.
+      </p>
+      <div class="controls">
+        <label
+          >Case family<select id="family" aria-label="Case family">
+            <option value="tables">One to three variables</option>
+            <option value="factors">Four-variable regrouping</option>
+          </select></label
+        ><label
+          >Table outcome<select id="filter" aria-label="Table outcome">
+            <option value="all">All saved tables</option>
+            <option value="direct">Accepted directly</option>
+            <option value="flipped">Accepted after a flip</option>
+            <option value="refused">Refused by this route</option>
+          </select></label
+        ><label
+          >Case number<input
+            id="number"
+            aria-label="Case number"
+            type="number"
+            min="1"
+            value="1" /></label
+        ><button id="previous">← Previous</button
+        ><button id="next">Next →</button>
+      </div>
+      <details>
+        <summary>Try your own small integer table</summary>
+        <p>
+          Enter 2, 4 or 8 energies, ordered 0/1, 00/01/10/11, or 000 through
+          111. Two-value tables allow integers −2 through 2; larger tables allow
+          −1 through 1. Every input in these domains is already covered by the
+          saved census. This retrieves its checked certificate, rather than
+          solving an unrestricted new input.
+        </p>
+        <label for="custom">Energy values</label
+        ><textarea id="custom" rows="2" placeholder="-1, -1, -1, 0"></textarea
+        ><button id="inspect-custom">Inspect this table</button>
+        <p id="custom-status" role="status"></p>
+      </details>
+      <p id="status" role="status">Loading the saved certificates…</p>
+      <button id="retry" hidden>Retry loading</button>
+      <div id="content" hidden>
+        <section id="factor-review" hidden>
+          <h3>Same function, different factors</h3>
+          <p>
+            Each row is a three-variable factor. Regrouping moves pair
+            contributions between factors; their sum stays unchanged for all 16
+            full assignments.
+          </p>
+          <div id="factor-tables"></div>
+        </section>
+        <h3 id="verdict"></h3>
+        <p id="explanation"></p>
+        <div class="workbench">
+          <div>
+            <h3>Assignment → original energy</h3>
+            <p id="assignment-help">
+              Select an assignment to inspect its exact cut. * marks every
+              original minimum.
+            </p>
+            <div id="bars"></div>
+            <button id="assignment-next">Next assignment →</button>
+          </div>
+          <div>
+            <h3>Certificate ledger</h3>
+            <dl id="ledger"></dl>
+            <p id="witness"></p>
+          </div>
+        </div>
+        <section id="network">
+          <h3>The cut construction</h3>
+          <p>
+            Arrows carry positive capacities. A cut charges an arrow only when
+            it leaves the source side. Node labels show the cut for your
+            selected assignment, with auxiliary labels minimized.
+          </p>
+          <svg
+            id="graph"
+            role="img"
+            aria-label="Saved graph-cut construction"
+            viewBox="0 0 650 400"
+          ></svg>
+          <p id="graph-note" role="status"></p>
+          <details>
+            <summary>Read every edge capacity</summary>
+            <ul id="edges"></ul>
+          </details>
+        </section>
+        <details>
+          <summary>Inspect the complete saved record</summary>
+          <pre id="record"></pre>
+        </details>
+      </div>
+    </section>
+    <details class="research">
+      <summary>02 / What was tested—and what this does not establish</summary>
+      <p>
+        The source is Kolmogorov and Zabih,
+        <a
+          href="https://www.cs.cornell.edu/people/vnk/papers/KZ-PAMI-graph_cuts.pdf"
+          >What Energy Functions Can Be Minimized via Graph Cuts? (2004)</a
+        >. This independent implementation checks the paper’s binary pairwise
+        and three-variable constructions, including additive offsets, variable
+        flips and regrouping.
+      </p>
+      <p>
+        The frozen table census contains 25 one-variable, 81 two-variable and
+        6,561 three-variable functions over specified small integer domains. Of
+        these, 4,366 are refused after all permitted variable flips. Refusal
+        means this route did not certify the input; it does not establish that
+        no other optimizer can solve it.
+      </p>
+      <p>
+        The 576 four-variable examples deliberately cancel pair terms across
+        factors. A naive per-factor gate rejects them; the paper’s existing
+        regrouping construction accepts them. This is a comparison with an
+        incomplete control, not an improvement over the paper.
+      </p>
+      <p>
+        An independent checker evaluated 182,950 brute-force graph cuts and
+        27,150 assignment-wise graph identities. A separate multi-transfer
+        regression exposed a mutable diagnostic snapshot in our code. The
+        snapshot was fixed, the failure retained, and a fresh run reproduced the
+        scientific cohort unchanged.
+      </p>
+      <p>
+        No natural-image evaluation, segmentation quality gain, speedup, new
+        graph-cut theorem, or general higher-order guarantee is claimed.
+      </p>
+    </details>
+    <footer>
+      Research and application by Harsh Kashyap. Source authors retain credit
+      for the construction.
+      <p>
+        <a href="https://github.com/Harsh23Kashyap/cut-witness"
+          >Code, protocol and saved evidence ↗</a
+        >
+      </p>
+    </footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</html>

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<project>/check_trace_snapshot.py", line 14, in <module>
+    checked=replay(terms,trace,[[0,0]]*4)
+  File "<project>/check_results.py", line 80, in replay
+    assert {tuple(t['scope']):t['table'] for t in step['terms_after']}==current
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

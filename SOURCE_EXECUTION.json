@@ -1,0 +1,10 @@
+{
+  "executed_commit": "66f59f5",
+  "executed_source": {
+    "energy.py": "0ed0eef89fb92e356727702e1105413261b91f1e3c9745cc67ea5db829c14d48",
+    "study.py": "8e0e562f903e1e06974aa6f8014a51c274c97dbbdc63e26eb06c18f8d8f63f4e"
+  },
+  "archive": "execution-source/",
+  "post_run_fix": "Intermediate diagnostic trace tables now copied rather than shared mutable references. First cohort needs only one transfer per factorization; fresh-body identity must be checked. Original outcomes are not overwritten.",
+  "new_regression": "Two shared-pair cancellations require multiple steps; first trace replay failed before correction, preserved inqa/trace-snapshot-first-attempt.log."
+}

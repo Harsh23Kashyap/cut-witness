@@ -1,0 +1,15 @@
+{
+  "name": "Ramin Zabih",
+  "paper_url": "https://www.cs.cornell.edu/people/vnk/papers/KZ-PAMI-graph_cuts.pdf",
+  "paper_sha256": "8b014c707079571f77f8b59732ab300d3363e7d11dfa4de4232b73cd1e3a344f",
+  "faculty_source": "https://tech.cornell.edu/people/ramin-zabih/",
+  "faculty_role": "Cornell Tech and Cornell Bowers professor of computer science, per current Tech profile",
+  "role_qualification": "Personal page lists Google/on-leave wording; A&S search result says Prof Emeritus, not resolved by direct tool (error). Preserve conflict, no assumption of recruiting/advising availability.",
+  "original_294_surname_matches": [],
+  "existing_campaign_matches": [],
+  "checked_date": "2026-12-15",
+  "reading_state": "Full13-page text read through all962layoutlines, includingproofs,appendices,refs. AllTables1\u201316 and constructionFig2/3 visually inspected onPDFpages5\u201310,12. Fig1conceptualalphaexpansion illustration not separately rendered.",
+  "mail_sent": false,
+  "linked_software_page": "https://www.cs.cornell.edu/~rdz/graphcuts.html",
+  "linked_software_observation": "Current primary HTML contains only Graph Cuts Home Page title, no software link. No author code acquired. This does not establish that software is globally unavailable."
+}

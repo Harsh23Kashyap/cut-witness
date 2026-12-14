@@ -1,0 +1,12 @@
+[
+  {
+    "file": "tables.json.gz",
+    "records": 6667,
+    "uncompressed_sha256": "a640b8d53b69294c56075dd557f1e81205e82f043944da1ef7c04972b4c8f283"
+  },
+  {
+    "file": "factors.json.gz",
+    "records": 576,
+    "uncompressed_sha256": "30a2527a77989c235479d5082dc7de5cebc2e5a119eb6982f7cdf231a2cad622"
+  }
+]

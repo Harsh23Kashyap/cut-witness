@@ -1,0 +1,36 @@
+{
+  "tables": [
+    {
+      "arity": 1,
+      "cases": 25,
+      "regular_without_flip": 25,
+      "accepted_after_nonzero_flip": 0,
+      "refused_by_route": 0,
+      "accepted_minimum_mismatches": 0,
+      "assignment_representation_mismatches": 0
+    },
+    {
+      "arity": 2,
+      "cases": 81,
+      "regular_without_flip": 50,
+      "accepted_after_nonzero_flip": 31,
+      "refused_by_route": 0,
+      "accepted_minimum_mismatches": 0,
+      "assignment_representation_mismatches": 0
+    },
+    {
+      "arity": 3,
+      "cases": 6561,
+      "regular_without_flip": 635,
+      "accepted_after_nonzero_flip": 1560,
+      "refused_by_route": 4366,
+      "accepted_minimum_mismatches": 0,
+      "assignment_representation_mismatches": 0
+    }
+  ],
+  "factor_cases": 576,
+  "factor_naive_gate_accepts": 0,
+  "factor_regrouped_exact": 576,
+  "regrouping_steps": 576,
+  "scope": "Authored integer conformance and known preprocessing, not image quality or new graph-cut theorem"
+}

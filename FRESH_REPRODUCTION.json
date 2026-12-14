@@ -1,0 +1,11 @@
+{
+  "state": "passed",
+  "scientific_bodies_identical": [
+    "manifest.json",
+    "summary.json",
+    "tables.json.gz",
+    "factors.json.gz"
+  ],
+  "terminal_timing_excluded": true,
+  "current_trace_fix_changes_cohort_outputs": false
+}

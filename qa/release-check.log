@@ -1,0 +1,16 @@
+{
+  "state": "passed",
+  "checks": {
+    "table_cases": 6667,
+    "accepted_graphs": 2301,
+    "refusals": 4366,
+    "brute_graph_cuts": 182950,
+    "assignment_graph_identities": 27150,
+    "factor_cases": 576,
+    "transfer_steps": 576
+  }
+}
+PASS: independently replayed multi-transfer snapshots retain intermediate tables.
+PASS: all 7,243 shipped records exactly project original saved results.
+PASS: 27,150 exact browser-module assignment identities and invalid-index guards.
+PASS: scientific seals, archived original code, independent checks, fresh four-body reproduction and exact runtime set.

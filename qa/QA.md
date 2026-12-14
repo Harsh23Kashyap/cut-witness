@@ -1,0 +1,11 @@
+# Cut Witness — native and computational checks
+
+All 7,243 shipped records equal the saved original study. The actual shipped browser math module passes 27,150 exact assignment identities. Independent scientific validation and corrected empty-directory reproduction pass; original first archives and execution-source snapshots remain unchanged.
+
+Native in-app browser checks on localhost4657: both case families; all three outcome filters and all; first/last case boundaries (including factor576 and refusal4366); previous/next; invalid case0; selected assignments including flipped01 and factor0111/1000; next assignment; expanded raw record, capacity list and source limitations. Actual JSON download parsed independently: factor0, selected assignment1000, cut11 + offset−8 = originalenergy3. Assignment button focus survives rerender; keyboard skip link focusesdesk.
+
+Small-table lookup matched [-1,-1,-1,0] to savedrecord26 and correctly showed a flipped certificate. Out-of-domain integers and malformed length refused without changing values. Real withheld study.json returned404 with visible Retry; restoring the file and clicking Retry recovered the desk. Initial nested-label exact locator miss and details-button role mismatch were QA-selector failures; explicit aria labels and text locators resolved them, not hidden app failures.
+
+Native screenshots inspected: desktop overview/graph,390px light graph,390px dark overview and graph. Dense edge weight text originally overlapped; replaced by a readable full edge capacity list and distinct cut highlight. Responsive graph switches to a vertical360×620 layout on phones. Width390 and820 had document scrollWidth equal viewport width. Theme restoredlight and viewport reset. Browser error log empty at final native check. CSS bar reveal is finite400ms with prefers-reduced-motion:none fallback; Next assignment is a static alternative.
+
+Manual spoken-screen-reader, OS reduced-motion emulation,200%browserzoom, exhaustive contrast/diagram review and external usability remain unverified. Scoped native AX/keyboard/responsive evidence is not a full formal accessibility audit or independent whole-skill score. Publication and first API performance responses are recorded separately.

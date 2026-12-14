@@ -1,0 +1,5 @@
+{
+  "state": "passed",
+  "assignment_cut_identities": 27150,
+  "scope": "Actual shipped math module against every accepted saved table assignment and all factor assignments"
+}

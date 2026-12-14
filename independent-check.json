@@ -1,0 +1,12 @@
+{
+  "state": "passed",
+  "checks": {
+    "table_cases": 6667,
+    "accepted_graphs": 2301,
+    "refusals": 4366,
+    "brute_graph_cuts": 182950,
+    "assignment_graph_identities": 27150,
+    "factor_cases": 576,
+    "transfer_steps": 576
+  }
+}
