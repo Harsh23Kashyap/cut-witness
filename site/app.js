@@ -125,6 +125,9 @@ function render() {
   el("export").disabled = false;
 }
 async function load() {
+  data = null; cases = [];
+  el("content").hidden = true; el("export").disabled = true;
+  el("status").textContent = "Loading saved certificates…";
   el("retry").hidden = true;
   try {
     const response = await fetch("study.json");
@@ -161,6 +164,7 @@ el("number").addEventListener("change", () => {
   if (!Number.isInteger(v) || v < 1 || v > cases.length) {
     el("status").textContent =
       `Enter a whole case number from 1 to ${cases.length}.`;
+    el("content").hidden = true; el("export").disabled = true;
     return;
   }
   position = v - 1;
@@ -189,7 +193,7 @@ el("assignment-next").addEventListener("click", () => {
 });
 el("theme").addEventListener("click", () => {
   const dark = document.body.classList.toggle("dark");
-  el("theme").textContent = dark ? "Light theme" : "Dark theme";
+  el("theme").setAttribute("aria-pressed", String(dark));
 });
 el("export").addEventListener("click", () => {
   const receipt = {
@@ -335,7 +339,8 @@ function drawGraph(g, cut) {
 }
 
 window.addEventListener("resize", () => {
-  if (cases.length) render();
+  const r = cases[position];
+  if (r && !el("content").hidden) { const factor = el("family").value === "factors"; drawGraph(factor ? r.graph : r.certificate.graph, assignmentCut(r, selectedAssignment, factor)); }
 });
 
 el("inspect-custom").addEventListener("click", () => {
